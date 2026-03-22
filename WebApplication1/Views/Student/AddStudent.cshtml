@@ -1,0 +1,20 @@
+﻿@model WebApplication1.Models.Student
+
+<form asp-controller="Student" asp-action="AddStudent" method="post">
+    <div>
+        <label asp-for="FullName">Enter your full name</label>
+        <input asp-for="FullName" />
+        <span asp-validation-for="FullName"></span>
+    </div>
+    <div>
+        <label asp-for="Age">Enter your age</label>
+        <input asp-for="Age" />
+        <span asp-validation-for="Age"></span>
+    </div>
+    <div>
+        <label asp-for="GroupName">Enter your group name</label>
+        <input asp-for="GroupName" />
+        <span asp-validation-for="GroupName"></span>
+    </div>
+    <button type="submit">Add</button>
+</form>

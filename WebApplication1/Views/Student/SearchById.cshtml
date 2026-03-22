@@ -1,0 +1,22 @@
+﻿@model WebApplication1.Models.Student
+<h1>Search by ID</h1>
+
+<form asp-controller="Student" asp-action="SearchById" method="get">
+    <label for="id">Enter ID for search</label>
+    <input name="id" type="text" />
+    <button type="submit">Search</button>
+</form>
+
+
+@if (Model != null)
+{
+    <p>Id: @Model.Id</p>
+    <p>Full name: @Model.FullName</p>
+    <p>Age: @Model.Age</p>
+    <p>Group: @Model.GroupName</p>
+    <p>Created at: @Model.CreatedAt</p>
+}
+else
+{
+    <p>try again</p>
+}
